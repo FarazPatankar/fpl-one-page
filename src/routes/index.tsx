@@ -7,7 +7,7 @@ export const Route = createFileRoute("/")({
 
 function App() {
   return (
-    <div className="min-h-screen">
+    <div>
       <div className="grid grid-cols-1 gap-4 md:grid-cols-4">
         <Deadline />
       </div>
