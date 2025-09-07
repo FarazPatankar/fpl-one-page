@@ -45,7 +45,7 @@ export const Deadline = () => {
   const { gameweek, deadline } = deadlineDataQuery.data;
 
   return (
-    <Card className="col-span-1">
+    <Card className="col-span-1 max-h-max">
       <CardHeader>
         <CardTitle>
           <span role="img" aria-label="clock">
